@@ -1,137 +1,191 @@
 <!doctype html>
-<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aditya Rajpara | IT Support, Data Engineering & Analytics</title>
-<meta name="description" content="Aditya Rajpara, based in Saint John, NB. Explore my work in technical support, data engineering, business intelligence and cybersecurity research.">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}
-body{margin:0;background:#fafaf7;color:#151922;font:16px/1.55 'Helvetica Neue',Arial,sans-serif;--blue:#2349eb;--line:#d8dbdf;--gray:#535b69}
-a,button{color:inherit;text-decoration:none;cursor:pointer}button,input,select,textarea{font:inherit;background:none;border:0;color:inherit}button{padding:0}a:hover,button:hover{color:var(--blue)}:focus-visible{outline:3px solid #ec8a24;outline-offset:4px}
-.wrap{width:min(88%,1210px);margin:auto}header{background:#fafaf7f5;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
-nav,.row,footer,.between,.filters{display:flex;align-items:center;gap:24px;flex-wrap:wrap}nav,.between,footer{justify-content:space-between}nav{height:78px;font-size:14px;font-weight:500}
-.logo{font-size:21px;letter-spacing:-1px;font-weight:650;display:flex;align-items:center;gap:10px}.logo svg{width:35px}#links{display:flex;gap:34px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:14px 22px;background:var(--blue);border-radius:9px;font-size:15px;color:white;font-weight:550}
-.btn:hover{background:#1435c7;color:white}nav .btn{background:#161923;padding:10px 18px;font-size:14px}.menu{display:none}
-.hero{display:grid;grid-template-columns:49% 51%;align-items:center;padding:clamp(56px,6vw,95px) 0}
-.small,.label,time,.tags,figcaption{font:12px/1.5 'SFMono-Regular',Consolas,monospace}.label,.small,figcaption{letter-spacing:1.4px;text-transform:uppercase}.label{color:var(--blue);font-weight:bold}
-.small{display:flex;align-items:center;gap:11px;letter-spacing:1px}.small:before{content:'';width:8px;height:8px;border-radius:50%;background:#16965b;box-shadow:0 0 0 4px #15985b1c;margin-left:4px}
-h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(84px,9.6vw,140px);letter-spacing:-.085em;line-height:.91;margin:32px 0 28px -0.045em;font-weight:600}
-em{font-family:Georgia,serif;color:var(--blue);font-weight:400;letter-spacing:-.067em}h1 em{font-size:1.06em}p{color:var(--gray);max-width:54ch}
-.lead{font-size:clamp(17px,1.5vw,21px);line-height:1.5;max-width:44ch}.hero .row{margin-top:32px;font-size:15px;font-weight:500}.under{border-bottom:1px solid;padding:4px 0}
-figure{position:relative}canvas{display:block;width:100%;aspect-ratio:1.18}figcaption{display:flex;justify-content:space-between;letter-spacing:.8px;color:#555e70;font-size:10px;margin:12px 4% 0}
-section:not(.hero){border-top:1px solid var(--line);padding:72px 0 90px}h2{font-size:clamp(39px,4.5vw,68px);letter-spacing:-.066em;font-weight:500;line-height:1.1;margin:12px 0 0}
-.filters{gap:6px}.filters button{padding:8px 14px;border-radius:24px;font-size:14px;border:1px solid var(--line)}.filters [aria-pressed=true]{background:#191d26;color:white;border-color:#191d26}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:38px 26px;margin-top:36px}article button{width:100%;text-align:left;display:block}article svg{width:100%;border-radius:15px;display:block;margin-bottom:20px}article button:hover svg{filter:saturate(1.3)}
-h3,.title{font-size:clamp(21px,2vw,28px);line-height:1.22;font-weight:550;letter-spacing:-.045em}.title{display:flex;justify-content:space-between;gap:10px}.desc{display:block;margin:10px 0;color:var(--gray)}.tags{color:var(--blue);display:block;margin-top:16px}
-.split{display:grid;grid-template-columns:34% minmax(0,1fr);gap:6%}.split h2{font-size:clamp(36px,4vw,56px)}.entry{padding:24px 0;border-bottom:1px solid var(--line)}.entry:first-child{padding-top:0}.entry:last-child{border:0;padding-bottom:0}.entry p{margin-top:8px;max-width:none}time{color:var(--gray)}.entry .between{gap:6px;margin-bottom:6px}.entry strong{color:var(--blue);font-weight:500}
-#contact{background:#111a36;color:white;padding:80px 0}#contact p,#contact .label{color:#c9d4fb;margin-bottom:18px}#contact h2{margin-bottom:28px}#contact a:hover,#contact button:hover{color:#acc5ff}
-form{min-width:0;grid-template-columns:minmax(0,1fr);display:grid;gap:16px}label{display:grid;gap:7px;font-size:14px}input,textarea,select{border:1px solid #637092;padding:12px;border-radius:7px;width:100%;font-size:16px;background:#1b2647}textarea{resize:vertical}form .btn{justify-self:start}footer{padding:24px 0;font-size:14px}dialog{border:0;border-radius:18px;padding:32px;width:min(92%,580px);color:inherit}dialog::backdrop{background:#111931a8}dialog h3,dialog p{margin:18px 0}dialog .btn{margin-top:24px}dialog button{font-size:26px}
-@media(max-width:940px){.wrap{width:90%}#links{gap:16px}.hero .row{gap:14px}.split{grid-template-columns:32% minmax(0,1fr);gap:4%}.hero .btn{padding:12px 16px}.hero{grid-template-columns:52% 48%}figcaption{font-size:9px}}
-@media(max-width:760px){nav{height:66px;gap:12px}.menu{display:block;font-size:21px}nav .btn{margin-left:auto;padding:8px 12px;gap:9px}.logo{font-size:17px;gap:6px}.logo svg{width:27px}#links{display:none;position:absolute;top:65px;left:0;right:0;background:#fafaf7;border-bottom:1px solid var(--line);padding:24px 5%}#links.open{display:grid}.hero,.split,.grid{grid-template-columns:100%;gap:36px}.hero{padding:44px 0 35px;gap:22px}h1{font-size:clamp(76px,19vw,115px);margin:24px 0}.hero .row{margin-top:24px;gap:20px}canvas{max-height:360px}.filters button{font-size:12px;padding:7px 10px}section:not(.hero),#contact{padding:48px 0}.grid{margin-top:24px}.small{font-size:10px}.hero .row{font-size:14px}.entry .between{align-items:flex-start;flex-direction:column}}
-@media(max-width:360px){nav .btn span{display:none}.hero .row{gap:12px}.hero .btn{padding:10px}.hero .row,.hero .btn{font-size:13px}.btn{gap:10px}.filters{gap:3px}.filters button{padding:6px 8px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-#jobs ul{margin:12px 0 0;padding-left:1.2em;color:var(--gray)}#jobs li+li{margin-top:6px}#jobs li::marker{color:var(--blue)}
-</style></head><body id="top">
-<header><nav class="wrap"><a class="logo" href="#top"><svg viewBox="0 0 42 36" aria-hidden="true"><path fill="#2349eb" d="M0 34 14 2h9L9 34zm14 0L28 2h5q14 5 2 19l6 13H31l-6-15q11-7 5-9L20 34z"/></svg>Aditya Rajpara</a>
-<div id="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#publication">Publication</a></div><a class="btn" href="#contact">Let's talk <span>↗</span></a><button class="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button></nav></header>
-<main><section class="hero wrap"><div><div class="small">Open to work · Saint John, NB</div>
-<h1>Aditya<br><em>Rajpara.</em></h1>
-<p class="lead">I work in IT support and data engineering. I troubleshoot network issues, build data pipelines and turn complex data into clear reports.</p>
-<div class="row"><a class="btn" href="#projects">View projects <span>↓</span></a><a class="under" href="https://www.linkedin.com/in/aditya-rajpara/">LinkedIn ↗</a><a class="under" href="https://github.com/AdityaRajpara">GitHub ↗</a></div></div>
-<figure><canvas aria-label="An interactive blue wireframe landscape"></canvas><figcaption><span>Fig. 01 &nbsp; / &nbsp; Data terrain</span><span>45.27° N &nbsp; 66.06° W</span></figcaption></figure></section>
-<section class="wrap" id="projects"><div class="between"><div><div class="label">01 &nbsp; / &nbsp; Portfolio</div><h2>Selected projects</h2></div><div class="filters" aria-label="Filter projects"></div></div><div class="grid"></div></section>
-<section class="wrap split" id="experience"><div><div class="label">02 &nbsp; / &nbsp; Career</div><h2>Experience</h2></div><div id="jobs"></div></section>
-<section class="wrap split" id="skills"><div><div class="label">Technical skills</div><h2>Tools I use</h2></div><div>
-<div class="entry"><h3>IT support &amp; networking</h3><p>Hardware diagnostics, incident triage, LAN setup, routers, IPv6 and wireless networking</p></div>
-<div class="entry"><h3>Data engineering</h3><p>Python, SQL Server, PostgreSQL, SSIS, Azure Data Factory, Databricks, PySpark, Kafka and dbt</p></div>
-<div class="entry"><h3>Business intelligence</h3><p>Power BI, DAX, SSRS, dimensional modelling, query tuning and Power Automate</p></div></div></section>
-<section class="wrap split" id="credentials"><div><div class="label">03 &nbsp; / &nbsp; Credentials</div><h2>Education &amp;<br>certifications</h2></div><div>
-<div class="entry"><h3>Cisco Networking Basics</h3><p>Completed coursework in networking fundamentals, including IPv6 and wireless networking.</p></div>
-<div class="entry"><h3>CompTIA Security+</h3><p>Exam preparation in progress.</p></div>
-<div class="entry"><div class="between"><h3>Concordia University</h3><time>2023 – 2024</time></div><p>Master’s in Information Systems Engineering · Montréal</p></div>
-<div class="entry"><div class="between"><h3>Indus University</h3><time>2018 – 2022</time></div><p>B.Tech in Computer Engineering · Ahmedabad</p></div></div></section>
-<section class="wrap split" id="publication"><div><div class="label">04 &nbsp; / &nbsp; Research</div><h2>Publication</h2></div><div class="entry"><time>IRJET · Vol. 9, Issue 4 · April 2022</time><h3 style="margin:14px 0">A Comprehensive Review of Cyber Security, Threats and Cyber Attacks</h3><p>Aditya P. Rajpara and Sejal Thakkar</p><a class="tags under" style="width:fit-content;font-size:15px" href="https://www.irjet.net/archives/V9/i4/IRJET-V9I403.pdf" target="_blank" rel="noopener">Read the paper (PDF) ↗</a></div></section>
-<section id="contact"><div class="wrap split"><div><div class="label">05 &nbsp; / &nbsp; Contact</div><h2>Let’s talk.</h2><p>I'm open to full-time and contract roles across Canada, including relocation.</p><div class="row"><a href="mailto:adirajpara@gmail.com">adirajpara@gmail.com</a><button class="under" id="copy" aria-live="polite">Copy email</button></div><br><a class="under" href="https://www.linkedin.com/in/aditya-rajpara/">Message me on LinkedIn ↗</a></div>
-<form><label>What would you like to discuss?<select name="topic"><option>Job opportunity</option><option>Project collaboration</option><option>Research question</option><option>General inquiry</option></select></label><label>Your name<input required name="sender" autocomplete="name" maxlength="80"></label><label>Message<textarea name="message" required rows="4" maxlength="1200" placeholder="Tell me about your team, role or idea…"></textarea></label><button class="btn">Open email draft ↗</button><p id="note" aria-live="polite">Review and send the message in your email app.</p></form></div></section></main>
-<footer class="wrap"><span>© Aditya Rajpara</span><a href="#top">Back to top ↑</a></footer>
-<dialog><div class="between"><span class="label"></span><button aria-label="Close">×</button></div><div id="details"></div></dialog>
-<script>
-const $=s=>document.querySelector(s);
-const jobs=[
-['TP · Teleperformance','Jun 2026 – Present','Technical Support Specialist','I help customers install and troubleshoot products, coordinate service appointments and follow up on unresolved issues.'],
-['IO Solutions','Oct 2025 – Apr 2026','Customer Service Representative',[
-'Asked callers to describe their concerns in their own words before narrowing down the issue.',
-'Summarized each request and checked that I understood the customer’s priorities.',
-'Explained available options in plain language and answered questions about the next steps.',
-'Closed calls by reviewing what had been resolved and clarifying any remaining follow-up.']],
-['GEXEL Telecom','Feb 2025 – Oct 2025','Customer Service Representative',[
-'Identified whether a connection issue affected one device or the entire home network.',
-'Guided callers through Wi-Fi checks one step at a time, using their results to select the next test.',
-'Explained diagnostic results in everyday language so callers understood why each check mattered.',
-'Recorded completed tests and their outcomes before escalating unresolved service issues.']],
-['GRATS Engineering and IT Solutions','Jun 2021 – Dec 2022','Data Engineer','I combined five insurance systems into a warehouse with six fact tables and twelve shared dimensions. Rewriting joins and adding SQL Server indexes cut a 45–60 minute actuarial report to about 10 minutes. I delivered SSRS reports and Power BI dashboards for finance, actuarial and compliance teams.'],
-['BrainyBeam Technologies','Jan 2021 – May 2021','Python Developer','I automated diagnostics and incident triage with Python, cutting average resolution time by 30%. I also documented support tools and coordinated hardware and network maintenance.'],
-['ARE InfoTech','Jun – Dec 2020','IT Support','I resolved hardware and software incidents, set up local networks, configured routers and helped upgrade firmware.']];
-$('#jobs').innerHTML=jobs.map(([company,date,role,desc])=>'<div class="entry"><div class="between"><strong>'+company+'</strong><time>'+date+'</time></div><h3>'+role+'</h3>'+(Array.isArray(desc)?'<ul><li>'+desc.join('</li><li>')+'</li></ul>':'<p>'+desc+'</p>')+'</div>').join('');
-const projects=[
-['TransitPulse','Engineering','Where do Halifax riders face the longest delays?','Python · PostgreSQL · dbt · Prefect','TransitPulse','I collected live transit feeds every minute and kept each snapshot. I used dbt to compare actual arrivals against schedules and mapped the results in Streamlit.','On day one, the median delay was 1.6 minutes. At the 90th percentile it was 12.7 minutes, showing how much a typical delay can hide.'],
-['Banking loan risk','Analytics','A closer look at default risk across 250,000+ loans.','SQL · Python · Power BI · DAX','banking-loan-portfolio-risk-analytics','I standardized loan statuses and used SQL window functions to group borrowers by risk. Credit utilization, payment history and debt-to-income ratios informed the early warnings.','The dashboard lets analysts compare outstanding principal and default rates by product, region and income band.'],
-['Aircraft predictive maintenance','AI & ML','Which engines should a maintenance crew inspect first?','LightGBM · PyTorch · DuckDB','aircraft-predictive-maintenance','I built 77 features from NASA turbofan sensor readings and compared a LightGBM model with an LSTM to estimate remaining engine life.','The dashboard translates predictions into a ranked maintenance queue. The model achieved a root mean square error of 15 cycles.'],
-['Delta Lake platform','Engineering','From raw source records to reporting tables on Azure.','Databricks · Delta Lake · PySpark · Airflow','medallion-delta-platform','I separated ingestion, validation and reporting into bronze, silver and gold layers. Airflow schedules the stages and Great Expectations checks the data.','The design keeps source records available for reprocessing and checks quality before data reaches reporting tables.'],
-['JobMatch','AI & ML','A ranked shortlist of job postings for a candidate.','Python · Claude API · SQLite · Pydantic','jobmatch','I built a queue that lets several workers score postings at once. Each worker claims a posting and validates the model response before saving it.','Content hashes identify duplicate postings. Expiring claims allow another worker to resume interrupted jobs.'],
-['SSIS to Azure migration','Engineering','Moving scheduled workloads from local servers to Azure.','ADF · ADLS Gen2 · Snowflake · Purview','ssis-to-azure-migration','I migrated SSIS pipelines to Azure Data Factory, combining data from eight or more sources in a central data lake. Azure DevOps automated deployments.','Monitoring and workload tuning helped reduce pipeline failures by about 40% and cloud costs by about 20%.'],
-['Streaming analytics','Engineering','Shortening the wait between an event and a dashboard update.','Kafka · Spark · Synapse · Power BI','','I replaced scheduled batches with Kafka and Spark Structured Streaming. Synapse served the processed events to Power BI.','The time from incoming events to reporting fell from hours to under five minutes.'],
-['Fraud detection','Analytics','Flagging unusual activity across 500,000+ transactions.','SQL · Python · Power BI','','I used transaction frequency checks and risk scores to highlight suspicious activity in a transaction stream.','A Power BI dashboard groups flagged activity so reviewers can identify concentrations of risk.']];
-const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
-function art(i){
-const colors=[['#183bcc','#ebf7ff'],['#d7e6de','#155747'],['#f3ddc6','#bc4d29'],['#181f38','#91abff'],['#e3def6','#5f48bf'],['#dceafa','#2457c5'],['#d6eee8','#007f73'],['#f9dccb','#932640']];
-let [bg,ink]=colors[i],shape=[
-()=>repeat(6,k=>'<path d="M-10 '+(45+k*28)+'H'+(130+k*21)+'l125 -125h350"/><circle fill="'+bg+'" cx="'+(305+k*21)+'" cy="'+(-80+k*28)+'" r="8"/>')+'<path stroke="#ffcc56" d="M70 -10V65l125 125H650"/><circle cx="195" cy="190" r="9" fill="#ffcc56"/>',
-()=>repeat(34,k=>'<rect stroke="none" fill="currentColor" x="'+(29+k*16)+'" width="10" rx="4" y="'+(201-(k*4+28*Math.sin(k*.52)+22))+'" height="230"/>'),
-()=>repeat(46,k=>'<ellipse transform="rotate('+k*7.826+' 300 120)" cx="300" cy="12" rx="26" ry="76"/>'),
-()=>repeat(9,k=>'<path d="M130 '+(68+k*14)+'l170 -62 170 62 -170 62z" fill="'+bg+'"/>'),
-()=>repeat(18,k=>'<rect x="'+(84+19*k)+'" y="38" width="111" height="165" rx="12" transform="rotate('+(k*3-26)+' '+(140+k*19)+' 120)"/>'),
-()=>repeat(22,k=>'<circle cx="'+(105+k*18)+'" cy="120" r="'+(30+3*k)+'"/>'),
-()=>repeat(20,k=>'<path d="M0 '+(40+7*k)+'Q150 300 300 120T600 '+(120+6*k)+'"/>'),
-()=>repeat(105,k=>'<circle cx="'+(25+k*47%550)+'" cy="'+(20+(k*71)%195)+'" r="'+(k%11==0?12:3)+'"/>')];
-return '<svg aria-hidden="true" viewBox="0 0 600 235" style="background:'+bg+';color:'+ink+'" fill="none" stroke="currentColor" stroke-width="'+(i===0?6:1.6)+'">'+shape[i]()+'</svg>'}
-$('.grid').innerHTML=projects.map(([name,type,desc,tags],i)=>'<article><button aria-haspopup="dialog" data-id="'+i+'">'+art(i)+'<span class="title">'+name+'<span>↗</span></span><span class="desc">'+desc+'</span><span class="tags">'+tags+'</span></button></article>').join('');
-const dlg=$('dialog');
-$('.grid').onclick=e=>{const el=e.target.closest('button');if(!el)return;
-const [name,type,desc,tags,repo,method,result]=projects[el.dataset.id];
-$('dialog .label').textContent=type;
-$('#details').innerHTML='<h3>'+name+'</h3><p>'+method+'</p><p>'+result+'</p><span class="tags">'+tags+'</span>'+(repo?'<a class="btn" href="https://github.com/AdityaRajpara/'+repo+'" target="_blank" rel="noopener">View code on GitHub ↗</a>':'<a class="btn" href="#contact">Discuss this project ↓</a>');
-dlg.showModal()};
-dlg.onclick=e=>{if(e.target.closest('button,a')||e.target===dlg)dlg.close()};
-for(const type of ['All','Engineering','Analytics','AI & ML']){
-let b=document.createElement('button');b.textContent=type;b.dataset.filter=type;b.setAttribute('aria-pressed',type==='All');$('.filters').append(b);
-b.onclick=()=>{for(let item of $('.filters').children)item.setAttribute('aria-pressed',item===b);[...$('.grid').children].forEach((a,i)=>a.hidden=type!=='All'&&projects[i][1]!==type)}}
-const menu=$('.menu');function toggle(open){$('#links').classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰'}
-$('nav').onclick=e=>toggle(e.target===menu&&!$('#links').classList.contains('open'));
-document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
-const email='adirajpara@gmail.com';
-$('#copy').onclick=async function(){try{await navigator.clipboard.writeText(email);this.textContent='Copied!'}catch{let r=document.createRange();r.selectNodeContents($('#contact a'));getSelection().removeAllRanges();getSelection().addRange(r);this.textContent='Address selected'}};
-$('form').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target),enc=encodeURIComponent;
-$('#note').textContent='If your email app didn’t open, copy my address and send your message directly.';
-location.href='mailto:'+email+'?subject='+enc(f.get('topic')+' — '+f.get('sender'))+'&body='+enc(f.get('message')+'\n\n'+f.get('sender'))};
-const canvas=$('canvas'),c=canvas.getContext('2d');let xShift=0;
-function terrain(){
-canvas.width=1200;canvas.height=1000;c.scale(2,2);
-c.strokeStyle='#dfe3ee';c.lineWidth=.7;
-for(let i=20;i<600;i+=40){c.beginPath();c.moveTo(i,0);c.lineTo(i,500);c.moveTo(0,i);c.lineTo(600,i);c.stroke()}
-for(let x of [20,580])for(let y of [20,460]){c.fillStyle='#758497';c.fillRect(x-5,y,11,1);c.fillRect(x,y-5,1,11)}
-function pt(u,v){
-const hill=(a,b,w,h)=>Math.exp(-(((u-a)/w)**2+((v-b)/h)**2));
-let z=245*hill(.64+xShift,.32,.205,.24)+120*hill(.24,.49,.18,.29)+96*hill(.77,.76,.21,.18)+13*Math.sin(u*12+v*6);
-return [45+420*u+108*v,190+88*u+185*v-z]}
-for(let j=0;j<76;j++){
-let v=j/76;c.beginPath();
-for(let i=0;i<=92;i++)c.lineTo(...pt(i/92,v));
-for(let i=92;i>=0;i--)c.lineTo(...pt(i/92,v+1/76));
-c.closePath();c.fillStyle='#f6f8ff';c.fill();c.strokeStyle='#2b4cf2';c.lineWidth=.94;c.stroke();
-c.beginPath();for(let i=0;i<=92;i+=2){c.moveTo(...pt(i/92,v));c.lineTo(...pt(i/92,v+1/76))}c.lineWidth=.62;c.stroke()}
-for(let [u,v,d] of [[.23,.45,85],[.64+xShift,.32,42],[.8,.73,100]]){
-let [x,y]=pt(u,v);c.strokeStyle='#1b38be';c.lineWidth=1;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-d);c.stroke();c.beginPath();c.arc(x,y,6,0,7);c.fillStyle='#153bed';c.fill();c.strokeStyle='white';c.lineWidth=2;c.stroke();c.fillRect(x-3,y-d-3,6,6)}
-}
-terrain();if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-canvas.onpointermove=e=>{xShift=.09*(e.offsetX/canvas.clientWidth-.5);terrain()};canvas.onpointerleave=()=>{xShift=0;terrain()}}
-</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aditya Rajpara, IT support in Saint John, NB</title>
+<meta name="description" content="Aditya Rajpara is a Technical Support Specialist in Saint John, New Brunswick, looking for IT support, operations and security roles across Canada.">
+<meta property="og:title" content="Aditya Rajpara, IT support in Saint John, NB">
+<meta property="og:description" content="Technical Support Specialist looking for IT roles in Saint John, across Canada or remote.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adityarajpara.github.io/">
+<meta name="theme-color" content="#d9e3ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2314263d'/%3E%3Cpath d='M7 25V11h5V7h8v4h5v14z' fill='%23f5c02c'/%3E%3C/svg%3E">
+<link rel="preload" href="atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- network socket and plug, reused across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="socket" viewBox="0 0 40 36">
+    <path d="M2 34V12h8V6h5V2h10v4h5v6h8v22z" fill="#060d17" stroke="#8fa3b8" stroke-width="2"/>
+    <path d="M10 33v-7M13 33v-7M16 33v-7M19 33v-7M22 33v-7M25 33v-7M28 33v-7M31 33v-7" stroke="#d9b54a" stroke-width="1.4"/>
+  </symbol>
+  <symbol id="plug" viewBox="0 0 40 36"><path d="M4 32V14h8V8h5V4h6v4h5v6h8v18z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="ground"><header class="top wrap">
+  <a class="name" href="#main">Aditya Rajpara</a>
+  <nav aria-label="Main"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="contact.html">Contact</a></nav>
+</header></div>
+
+<main id="main">
+<section class="ground"><div class="hero wrap">
+  <div class="intro">
+    <h1>I'm&nbsp;Aditya. I&nbsp;fix&nbsp;IT problems.</h1>
+    <div class="pitch">
+      <p>I'm a Technical Support Specialist in Saint John, New Brunswick, and I'm looking for my next IT job.</p>
+      <p class="btns"><a class="btn" href="contact.html?topic=resume">Request my resume</a><a class="btn alt" href="https://linkedin.com/in/aditya-rajpara" target="_blank" rel="noopener">View my LinkedIn</a></p>
+    </div>
+  </div>
+
+  <h2 class="ask" id="ask">What does your team need help with?</h2>
+  <div class="patch" id="patch">
+    <div class="ports" role="tablist" aria-orientation="vertical" aria-labelledby="ask">
+      <button class="port support" role="tab" id="p1" aria-controls="a1" aria-selected="true"><span>Our help desk needs another person</span><i class="sock"><svg><use href="#socket"/></svg><svg class="pl"><use href="#plug"/></svg></i></button>
+      <button class="port ops" role="tab" id="p2" aria-controls="a2" aria-selected="false" tabindex="-1"><span>Systems fail and nobody knows why</span><i class="sock"><svg><use href="#socket"/></svg><svg class="pl"><use href="#plug"/></svg></i></button>
+      <button class="port sec" role="tab" id="p3" aria-controls="a3" aria-selected="false" tabindex="-1"><span>We need someone who thinks about security</span><i class="sock"><svg><use href="#socket"/></svg><svg class="pl"><use href="#plug"/></svg></i></button>
+      <button class="port auto" role="tab" id="p4" aria-controls="a4" aria-selected="false" tabindex="-1"><span>We do too much by hand</span><i class="sock"><svg><use href="#socket"/></svg><svg class="pl"><use href="#plug"/></svg></i></button>
+    </div>
+    <div class="answers">
+      <i class="sock in" aria-hidden="true"><svg><use href="#socket"/></svg><svg class="pl"><use href="#plug"/></svg></i>
+      <div class="ans on" role="tabpanel" id="a1" aria-labelledby="p1" tabindex="0">
+        <h3>That's the job I do today.</h3>
+        <p>At TP I provide first-level technical support. I diagnose the issue, escalate it when it needs another team and follow up until it's resolved.</p>
+        <p>I started out in Level 1 support at ARE InfoTech, fixing hardware, software and network problems.</p>
+        <p class="fit"><b>Roles that fit:</b> IT support, service desk, technical support</p>
+      </div>
+      <div class="ans" role="tabpanel" id="a2" aria-labelledby="p2" tabindex="0">
+        <h3>I look for the cause, not just the symptom.</h3>
+        <p>At GRATS I monitored an insurance client's production systems and traced failures to their root cause. One key report took 45 to 60 minutes. I found the slow queries and got it down to about 10.</p>
+        <p>Then I wrote the procedures so their own team could run it all.</p>
+        <p class="fit"><b>Roles that fit:</b> IT operations, systems support, application support</p>
+      </div>
+      <div class="ans" role="tabpanel" id="a3" aria-labelledby="p3" tabindex="0">
+        <h3>Security is what I studied.</h3>
+        <p>I have a Master's in Information Systems Security from Concordia University and a published paper on cyber threats and attacks.</p>
+        <p>I've completed Cisco's Networking Basics and I'm studying for CompTIA Security+ and A+.</p>
+        <p class="fit"><b>Roles that fit:</b> junior security analyst, security operations, access management</p>
+      </div>
+      <div class="ans" role="tabpanel" id="a4" aria-labelledby="p4" tabindex="0">
+        <h3>I write the script so people don't have to.</h3>
+        <p>At BrainyBeam my Python scripts for diagnostics and incident triage cut average resolution time by 30%. At GRATS I automated billing and compliance notifications with Power Automate.</p>
+        <p class="fit"><b>Roles that fit:</b> application support, automation, reporting and data</p>
+      </div>
+    </div>
+    <svg class="cable" aria-hidden="true"><path class="c1"/><path class="c2"/></svg>
+  </div>
+</div></section>
+
+<section class="facts wrap" aria-label="Key facts for hiring managers">
+  <dl>
+    <div><dt>Based in</dt><dd>Saint John, New Brunswick</dd></div>
+    <div><dt>Work setup</dt><dd>On-site, hybrid or remote</dd></div>
+    <div><dt>Job type</dt><dd>Full-time or contract</dd></div>
+    <div><dt>Relocation</dt><dd>Yes, within Canada</dd></div>
+  </dl>
+</section>
+
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+  <article class="job">
+    <p class="dates">Jun 2026 to present</p>
+    <div><h3>Technical Support Specialist</h3><p class="org">TP, remote</p>
+      <ul><li>Provide first-level support for product installation, operation, maintenance and troubleshooting.</li><li>Diagnose issues with established tools and procedures, and escalate to the right internal team when needed.</li><li>Schedule service calls and follow up until the issue is resolved.</li><li>Keep accurate case records and resolution notes.</li></ul></div>
+    <ul class="areas"><li class="support">Support</li></ul>
+  </article>
+  <article class="job">
+    <p class="dates">Oct 2025 to Apr 2026</p>
+    <div><h3>Customer Service Representative</h3><p class="org">IO Solutions</p>
+      <ul><li>Asked callers to describe their concerns in their own words before narrowing down the issue.</li><li>Summarized each request and checked that I understood the customer's priorities.</li><li>Explained available options in plain language and answered questions about the next steps.</li><li>Closed calls by reviewing what had been resolved and clarifying any remaining follow-up.</li></ul></div>
+    <ul class="areas"><li class="support">Support</li></ul>
+  </article>
+  <article class="job">
+    <p class="dates">Feb 2025 to Oct 2025</p>
+    <div><h3>Customer Service Representative</h3><p class="org">GEXEL Telecom</p>
+      <ul><li>Identified whether a connection issue affected one device or the entire home network.</li><li>Guided callers through Wi-Fi checks one step at a time, using their results to select the next test.</li><li>Explained diagnostic results in everyday language so callers understood why each check mattered.</li><li>Recorded completed tests and their outcomes before escalating unresolved service issues.</li></ul></div>
+    <ul class="areas"><li class="support">Support</li></ul>
+  </article>
+  <article class="job">
+    <p class="dates">Jun 2021 to Dec 2022</p>
+    <div><h3>Data Engineer</h3><p class="org">GRATS Engineering &amp; IT Solutions, India</p>
+      <ul><li>Monitored an insurance client's production systems and traced failures to their root cause.</li><li>Cut a key report from 45 to 60 minutes down to about 10 by tuning SQL Server queries.</li><li>Automated billing and compliance notifications with Power Automate.</li><li>Wrote operating procedures and handover guides so the client's team could run the systems themselves.</li></ul></div>
+    <ul class="areas"><li class="ops">Operations</li><li class="auto">Automation</li></ul>
+  </article>
+  <article class="job">
+    <p class="dates">Jan 2021 to May 2021</p>
+    <div><h3>Python Developer</h3><p class="org">BrainyBeam Technologies, India</p>
+      <ul><li>Wrote Python scripts for IT diagnostics and incident triage, which cut average resolution time by 30%.</li><li>Built internal tools and documentation for the support team.</li><li>Worked with vendors and infrastructure teams on hardware and network maintenance.</li></ul></div>
+    <ul class="areas"><li class="auto">Automation</li><li class="support">Support</li></ul>
+  </article>
+  <article class="job">
+    <p class="dates">Jun 2020 to Dec 2020</p>
+    <div><h3>IT Support</h3><p class="org">ARE InfoTech, Ahmedabad, India</p>
+      <ul><li>Provided Level 1 support for hardware, software and network problems.</li><li>Helped set up LAN networks, configure routers and upgrade firmware.</li><li>Documented incidents, troubleshooting steps and resolutions.</li></ul></div>
+    <ul class="areas"><li class="support">Support</li></ul>
+  </article>
+</section>
+
+<section class="ticket" aria-labelledby="tk">
+  <div class="wrap">
+    <h2 id="tk">How I'd handle this one: “I can't open the shared drive.”</h2>
+    <ol>
+      <li><h3>Listen</h3><p>It's one laptop and it started this morning. Everyone else can open the drive.</p></li>
+      <li><h3>Test</h3><p>The network is fine and the server is up, but the laptop can't find the server by name.</p></li>
+      <li><h3>Fix</h3><p>The laptop saved an old address for the server. I clear it and the drive opens.</p></li>
+      <li><h3>Write it down</h3><p>The user confirms it works. The steps go in the ticket for the next person.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="support"><h3>Support</h3><ul><li>First-level support</li><li>Hardware and software troubleshooting</li><li>Windows 10 and 11</li><li>Microsoft 365</li><li>Escalation and case records</li></ul></div>
+    <div class="ops"><h3>Operations</h3><ul><li>TCP/IP, LAN and routers</li><li>System monitoring</li><li>Root cause analysis</li><li>Linux command line</li><li>Microsoft Azure and Docker</li></ul></div>
+    <div class="sec"><h3>Security</h3><ul><li>Role-based access control</li><li>Cyber threats and attacks</li><li>Data protection</li><li>Security+ in progress</li></ul></div>
+    <div class="auto"><h3>Automation and data</h3><ul><li>Python</li><li>Power Automate</li><li>SQL Server and T-SQL</li><li>Power BI and SSRS</li><li>Git and GitHub Actions</li></ul></div>
+  </div>
+</section>
+
+<section class="wrap" id="training">
+  <h2>Certifications and education</h2>
+  <div class="train">
+    <ul>
+      <li><b>Networking Basics</b><span>Cisco Networking Academy</span><em>Completed December 2026</em></li>
+      <li><b>Security+</b><span>CompTIA</span><em>In progress</em></li>
+      <li><b>A+</b><span>CompTIA</span><em>In progress</em></li>
+    </ul>
+    <ul>
+      <li><b>Master's, Information Systems Security</b><span>Concordia University, Montréal</span><em>2023 to 2024</em></li>
+      <li><b>B.Tech, Computer Engineering</b><span>Indus University, Ahmedabad</span><em>2018 to 2022</em></li>
+      <li><b>A Comprehensive Review of Cyber Security, Threats and Cyber Attacks</b><span>Published paper, IRJET</span><em>April 2022</em></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <article><h3>JobMatch</h3><p>Reads job postings, scores each one against a candidate profile with the Claude API and exports a ranked shortlist. If it crashes halfway, it picks up where it left off without repeating work.</p><p class="areas"><span class="auto">Automation</span><span class="sec">Security</span></p><a href="https://github.com/AdityaRajpara/jobmatch" target="_blank" rel="noopener">See the JobMatch code</a></article>
+    <article><h3>TransitPulse</h3><p>Checks Halifax Transit's live feed every minute and shows which routes and stops are unreliable. On the first day the typical delay was 1.6 minutes, but 1 stop in 10 ran at least 12.7 minutes late.</p><p class="areas"><span class="ops">Operations</span></p><a href="https://github.com/AdityaRajpara/TransitPulse" target="_blank" rel="noopener">See the TransitPulse code</a></article>
+    <article><h3>Aircraft maintenance</h3><p>Uses NASA sensor data to estimate how much life each engine has left, so a maintenance team knows what to fix first. Of 100 test engines, it flagged 14 as critical.</p><p class="areas"><span class="ops">Operations</span></p><a href="https://github.com/AdityaRajpara/aircraft-predictive-maintenance" target="_blank" rel="noopener">See the aircraft maintenance code</a></article>
+  </div>
+  <p class="more">I've also built a <a href="https://github.com/AdityaRajpara/ssis-to-azure-migration" target="_blank" rel="noopener">simulated move from a legacy system to Azure</a>, a <a href="https://github.com/AdityaRajpara/medallion-delta-platform" target="_blank" rel="noopener">data pipeline that sets bad records aside</a> and <a href="https://github.com/AdityaRajpara/adityarajpara.github.io" target="_blank" rel="noopener">this website</a>.</p>
+</section>
+</main>
+
+<section class="end">
+  <div class="wrap">
+    <h2>Hiring for an IT role?</h2>
+    <p>Tell me what the job is and I'll send you my resume.</p>
+    <p class="btns"><a class="btn" href="contact.html?topic=resume">Request my resume</a><a class="btn alt" href="mailto:adirajpara@gmail.com">Email me</a></p>
+  </div>
+</section>
+<footer class="wrap"><span>Aditya Rajpara, <span class="yr">2026</span></span><nav aria-label="Footer"><a href="https://linkedin.com/in/aditya-rajpara" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/AdityaRajpara" target="_blank" rel="noopener">GitHub</a><a href="#main">Back to top</a></nav></footer>
+<script src="script.js"></script>
+</body>
+</html>
